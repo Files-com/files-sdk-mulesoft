@@ -13,6 +13,8 @@ import com.files.models.Group;
  * All permissions can be managed via Groups, and Groups can also be synced to your identity platform via LDAP or SCIM.
  *
  * Files.com's Group Admin feature allows you to define Group Admins, who then have access to add and remove users within their groups.
+ *
+ * Group Admins are always members of the groups they administer. They receive the group's folder permissions, protocol access, and any Workspace or Child Site administration assigned to the group.
  */
 public class GroupModel implements Serializable {
   public GroupModel() {

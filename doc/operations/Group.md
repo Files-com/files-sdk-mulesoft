@@ -6,6 +6,8 @@ All permissions can be managed via Groups, and Groups can also be synced to your
 
 Files.com's Group Admin feature allows you to define Group Admins, who then have access to add and remove users within their groups.
 
+Group Admins are always members of the groups they administer. They receive the group's folder permissions, protocol access, and any Workspace or Child Site administration assigned to the group.
+
 ## List Groups
 
 ### XML Element
@@ -110,8 +112,8 @@ Files.com's Group Admin feature allows you to define Group Admins, who then have
 | --------- | ----------- |
 | name<br/>*String*<br/>**Required** | Group name. |
 | notes<br/>*String* | Group notes. |
-| userIds<br/>*String* | A list of user ids. If sent as a string, should be comma-delimited. |
-| adminIds<br/>*String* | A list of group admin user ids. If sent as a string, should be comma-delimited. |
+| userIds<br/>*String* | A list of group member user IDs. Users listed in `admin_ids` are also members, even if omitted from this list. If sent as a string, use a comma-delimited list. |
+| adminIds<br/>*String* | A list of Group Admin user IDs. Each listed user is also a group member and receives the group's access, even if omitted from `user_ids`. If sent as a string, use a comma-delimited list. |
 
 
 ### Example Operation
@@ -165,8 +167,8 @@ Files.com's Group Admin feature allows you to define Group Admins, who then have
 | --------- | ----------- |
 | id<br/>*Long*<br/>**Required** | Group ID. |
 | notes<br/>*String* | Group notes. |
-| userIds<br/>*String* | A list of user ids. If sent as a string, should be comma-delimited. |
-| adminIds<br/>*String* | A list of group admin user ids. If sent as a string, should be comma-delimited. |
+| userIds<br/>*String* | A list of group member user IDs. Users listed in `admin_ids` are also members, even if omitted from this list. If sent as a string, use a comma-delimited list. |
+| adminIds<br/>*String* | A list of Group Admin user IDs. Each listed user is also a group member and receives the group's access, even if omitted from `user_ids`. If sent as a string, use a comma-delimited list. |
 | name<br/>*String* | Group name. |
 
 
